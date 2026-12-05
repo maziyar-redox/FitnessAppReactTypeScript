@@ -8,22 +8,22 @@ import BenefitsPageGraphic from "@/assets/BenefitsPageGraphic.png";
 
 const benefits: Array<BenefitType> = [
     {
-      icon: <HomeModernIcon className="h-6 w-6" />,
-      title: "State of the Art Facilities",
-      description:
-        "Neque adipiscing amet amet enim. Feugiat dolor enim fermentum in a in lectus pellentesque. Ullamcorper et.",
+        icon: <HomeModernIcon className="h-6 w-6" />,
+        title: "State of the Art Facilities",
+        description:
+            "Neque adipiscing amet amet enim. Feugiat dolor enim fermentum in a in lectus pellentesque. Ullamcorper et.",
     },
     {
-      icon: <UserGroupIcon className="h-6 w-6" />,
-      title: "100's of Diverse Classes",
-      description:
-        "Eu ipsum id egestas risus tempus enim semper felis quis. Nec consectetur ac venenatis facilisi est. Eget ac turpis id.",
+        icon: <UserGroupIcon className="h-6 w-6" />,
+        title: "100's of Diverse Classes",
+        description:
+            "Eu ipsum id egestas risus tempus enim semper felis quis. Nec consectetur ac venenatis facilisi est. Eget ac turpis id.",
     },
     {
-      icon: <AcademicCapIcon className="h-6 w-6" />,
-      title: "Expert and Pro Trainers",
-      description:
-        "Fusce vestibulum aliquam ut cras. Nisl lectus egestas sapien nisl. Lacus at mi sit pellentesque. Congue parturient.",
+        icon: <AcademicCapIcon className="h-6 w-6" />,
+        title: "Expert and Pro Trainers",
+        description:
+            "Fusce vestibulum aliquam ut cras. Nisl lectus egestas sapien nisl. Lacus at mi sit pellentesque. Congue parturient.",
     },
 ];
 
@@ -72,9 +72,9 @@ const Benefits = ({ setSelectedPage }: Props) => {
                         <div className="relative">
                             <div className="before:absolute before:-top-20 before:-left-20 before:z-[-1] before:content-abstractwaves">
                                 <motion.div viewport={{ once: true, amount: 0.5 }} variants={{
-                                    hidden: { opacity: 0, x: -50 },
-                                    visible: { opacity: 1, x: 0 }
-                                    }} transition={{ duration: 0.5}} initial="hidden" whileInView="visible">
+                                hidden: { opacity: 0, x: -50 },
+                                visible: { opacity: 1, x: 0 }
+                                }} transition={{ duration: 0.5}} initial="hidden" whileInView="visible">
                                     <HText>
                                         MILIONS OF HAPPY MEMEBERS GETTING <span className="text-primary-500">FIT</span>.
                                     </HText>
